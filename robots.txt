@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://AbrarulKarim.github.io/garden/sitemap.xml

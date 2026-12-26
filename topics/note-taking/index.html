@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en" data-palette="sky">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Note-taking · Abrarul Karim | Thoughts and Opinions</title>
+<meta name="description" content="A digital garden of linked notes on reading, attention, learning and research.">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'">
+<meta property="og:site_name" content="Abrarul Karim | Thoughts and Opinions">
+<meta property="og:title" content="Note-taking">
+<meta property="og:description" content="A digital garden of linked notes on reading, attention, learning and research.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://AbrarulKarim.github.io/garden/static/social-preview.png?v=f14c52a361">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Abrarul Karim | Thoughts and Opinions">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/garden/static/icons/icon-name.svg?v=f14c52a361" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/garden/static/icons/apple-touch-name-sky.png?v=f14c52a361">
+<link rel="preload" href="/garden/static/fonts/InterVariable-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/garden/static/style.css?v=f14c52a361">
+<script src="/garden/static/theme-init.js?v=f14c52a361"></script>
+<script type="module" src="/garden/static/garden.js?v=f14c52a361"></script>
+<script type="application/json" id="garden-config">{"base": "/garden/", "trailSize": 3, "reading": {"hideAfter": 100, "showAbove": 60, "showNearEnd": 100, "hideFromEnd": 320, "minScroll": 600}}</script>
+</head>
+<body class="layout-space">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="top-in">
+    <div class="top-start">
+      <a class="brand" href="/garden/" data-note="index"><span class="brand-name">Abrarul Karim<span class="brand-rest"> | Thoughts and Opinions</span></span></a>
+      <nav class="nav" aria-label="Site">
+<a href="/garden/now/" data-note="now">Now</a><a href="/garden/topics/" class="menu-btn" id="topics-btn" data-menu="topics" aria-controls="index-panel" aria-expanded="false" aria-haspopup="true" aria-current="page">Topics</a><a href="/garden/about/" data-note="about">About</a><a href="https://abrarulkarim.github.io/">Portfolio</a>      </nav>
+    </div>
+    <form class="search" role="search" action="/garden/search/" method="get">
+      <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" name="q" id="search-input" placeholder="Search notes…" autocomplete="off" spellcheck="false"
+             aria-label="Search notes" aria-controls="search-results" aria-expanded="false" aria-autocomplete="list">
+      <kbd aria-hidden="true">/</kbd>
+      <div class="search-results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+    </form>
+    <div class="top-end">
+      <button class="text-btn" type="button" id="clear-trail" hidden>Clear trail</button>
+      <a href="/garden/notes/" class="text-btn" id="all-notes-btn">All notes</a>
+      <button class="icon-btn" type="button" id="index-toggle" aria-controls="index-panel" aria-expanded="false" aria-label="Menu" title="Topics and pages">
+        <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+      </button>
+      <button class="icon-btn" type="button" id="pad-toggle" aria-controls="pad" aria-expanded="false" aria-label="Scratchpad" title="Scratchpad (Alt+P)">
+        <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="m13.5 6.5 4 4"/></svg>
+      </button>
+      <div class="theme-pick" id="theme-pick">
+        <button class="icon-btn" type="button" id="theme-toggle" aria-haspopup="menu" aria-controls="theme-menu" aria-expanded="false" aria-label="Choose a theme">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg>
+        </button>
+        <div class="theme-menu" id="theme-menu" role="menu" aria-label="Theme" hidden>
+          <button type="button" role="menuitemradio" aria-checked="false" tabindex="-1" data-set-palette="sky" data-set-mode="light"><span class="swatch" style="--sw-bg:#f2f8fe;--sw-ink:#1f5c99" aria-hidden="true"></span><span>Sky</span><span class="theme-mode">light</span></button>
+          <button type="button" role="menuitemradio" aria-checked="false" tabindex="-1" data-set-palette="plum" data-set-mode="light"><span class="swatch" style="--sw-bg:#fbf7ec;--sw-ink:#74426a" aria-hidden="true"></span><span>Cream</span><span class="theme-mode">light</span></button>
+          <button type="button" role="menuitemradio" aria-checked="false" tabindex="-1" data-set-palette="sky" data-set-mode="dark"><span class="swatch" style="--sw-bg:#1a2333;--sw-ink:#a5cff3" aria-hidden="true"></span><span>Night</span><span class="theme-mode">dark</span></button>
+          <button type="button" role="menuitemradio" aria-checked="false" tabindex="-1" data-set-palette="plum" data-set-mode="dark"><span class="swatch" style="--sw-bg:#1e1a1f;--sw-ink:#d7b8cf" aria-hidden="true"></span><span>Aubergine</span><span class="theme-mode">dark</span></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<aside class="trail" id="trail" aria-label="Notes you came from" hidden></aside>
+
+<main id="main" tabindex="-1">
+  <nav class="chips" id="trail-chips" aria-label="Notes you came from" hidden></nav>
+<div class="space">
+  <nav class="space-side" aria-label="Topic tree">
+  <a class="space-home" href="/garden/topics/">Topics</a>
+  <ul class="tree">
+</ul>
+
+</nav>
+
+  <div class="space-main page">
+    <nav class="crumbs" aria-label="Breadcrumbs">
+      <a href="/garden/topics/">Topics</a>
+      <span class="sep" aria-hidden="true">/</span><span aria-current="page">Note-taking</span>
+    </nav>
+    <h1>Note-taking</h1>
+    <p class="space-meta">0 notes</p>
+<p class="lede">How this garden works, and the ideas behind it.</p>    <section class="space-section">
+      <h2>Notes</h2>
+<p class="space-hint">No notes directly in this topic; see the sub-topics above.</p>    </section>
+  </div>
+</div>
+  <footer class="site-foot">
+    <span>Abrarul Karim | Thoughts and Opinions</span>
+<a href="/garden/impressum/">Impressum</a><a href="/garden/privacy/">Privacy</a>    <a href="/garden/notes/">All notes</a>
+    <a href="/garden/topics/">Topics</a>
+  </footer>
+</main>
+
+<aside class="index-panel" id="index-panel" aria-label="Topics">
+  <div class="ip-head">
+    <span class="ip-title">Topics</span>
+    <button type="button" class="icon-btn ip-close" id="index-close" aria-label="Close">
+      <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+  <div class="ip-body">
+    <ul class="tmenu">
+</ul>
+
+    <p class="ip-more"><a href="/garden/topics/">All topics</a></p>
+  </div>
+  <nav class="ip-nav" aria-label="Pages">
+<a href="/garden/now/" data-note="now">Now</a><a href="/garden/about/" data-note="about">About</a><a href="https://abrarulkarim.github.io/">Portfolio</a>    <a href="/garden/notes/">All notes</a>
+  </nav>
+</aside><aside class="pad" id="pad" aria-label="Scratchpad" hidden>
+  <div class="pad-head">
+    <span class="pad-title">Scratchpad</span>
+    <div class="pad-actions">
+      <button type="button" class="icon-btn pad-btn" id="pad-link" title="Insert a link to this note" aria-label="Insert a link to this note"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg></button>
+      <button type="button" class="icon-btn pad-btn" id="pad-quote" title="Quote the text selected in the note" aria-label="Quote the selected text"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h4v4c0 3-1.5 5-4 6"/><path d="M14 7h4v4c0 3-1.5 5-4 6"/></svg></button>
+      <button type="button" class="icon-btn pad-btn" id="pad-copy" title="Copy everything" aria-label="Copy everything"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg></button>
+      <button type="button" class="icon-btn pad-btn" id="pad-download" title="Download as Markdown" aria-label="Download as Markdown"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg></button>
+      <button type="button" class="icon-btn pad-btn" id="pad-clear" title="Clear the scratchpad" aria-label="Clear the scratchpad"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14"/><path d="M10 7V5h4v2"/><path d="M7 7l1 13h8l1-13"/></svg></button>
+      <button type="button" class="icon-btn pad-btn" id="pad-close" title="Hide the scratchpad (Alt+P)" aria-label="Hide the scratchpad"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+  </div>
+  <div class="pad-editor" id="pad-text" contenteditable="true" role="textbox" aria-multiline="true" spellcheck="true"
+       aria-label="Scratchpad, Markdown" data-placeholder="Notes while you read, in Markdown. Kept in this browser only, across pages and restarts. The buttons above insert a [[link]] to this note or quote the text you selected."></div>
+  <div class="pad-foot"><span id="pad-status" aria-live="polite">Saved</span><span>Markdown · Ctrl+click a link</span></div>
+</aside>
+<div class="popover" id="popover" hidden></div>
+<div class="scrim" id="scrim" hidden></div>
+</body>
+</html>
